@@ -18,9 +18,9 @@
   {
    "source": "engine",
    "ok": true,
-   "bookings": 0
+   "bookings": 1
   }
  ],
- "direct_bookings": 0,
+ "direct_bookings": 1,
  "double_bookings": []
 }
